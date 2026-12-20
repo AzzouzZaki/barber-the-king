@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Barber the king | حجز موعد حلاقة — المحمدية، الجزائر</title>
+    <meta
+      name="description"
+      content="احجز موعد الحلاقة في صالون Barber the king بالمحمدية، الجزائر في أقل من 30 ثانية."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23143a2f'/%3E%3Cpath d='M6 22h20l-1.5-10-4.5 4-4-7-4 7-4.5-4L6 22Z' fill='none' stroke='%23f3e4c3' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Clearly Separated Demo Bar (Owner Only) -->
+    <div class="demo-bar" role="region" aria-label="Demo preview bar">
+      <div class="container demo-bar-inner">
+        <span class="demo-bar-text" data-i18n="demoBarText">
+          نموذج تجريبي خاص بصالون Barber the king
+        </span>
+        <button type="button" class="demo-bar-btn" id="openOwnerModalBtn" data-i18n="demoBarBtn">
+          شاهد كيف تصلك الحجوزات (خاص بالصالون)
+        </button>
+      </div>
+    </div>
+
+    <!-- Top Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Barber the king">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M3 18h18l-1.5-10-4.5 4-3-6-3 6-4.5-4L3 18Z"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+              />
+              <path d="M4 21h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" dir="ltr">Barber the king</span>
+            <span class="brand-city" data-i18n="brandCity">المحمدية، الجزائر</span>
+          </span>
+        </a>
+
+        <nav class="header-nav" aria-label="Navigation">
+          <a href="#booking" data-i18n="navBook">حجز موعد</a>
+          <a href="#services" data-i18n="navServices">الأسعار</a>
+          <a href="#gallery" data-i18n="navGallery">أعمالنا</a>
+          <a href="#info" data-i18n="navLocation">العنوان والأوقات</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="lang-toggle"
+            id="langToggle"
+            aria-label="Changer la langue"
+          >
+            <span class="lang-option active" data-lang="ar">العربية</span>
+            <span class="lang-option" data-lang="fr">FR</span>
+          </button>
+          <a href="#booking" class="btn btn-primary btn-sm header-cta" data-i18n="headerBookBtn">
+            احجز الآن
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="trust-pill">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span class="trust-score">4.8</span>
+              <span class="trust-meta" data-i18n="ratingMeta">12 تقييم على Google Maps</span>
+            </div>
+
+            <h1 class="hero-title" data-i18n="heroTitle">
+              حلاقة نظيفة، موعدك مضبوط، وبلا انتظار في الصالون.
+            </h1>
+
+            <p class="hero-subtitle" data-i18n="heroSubtitle">
+              اختر الخدمة والوقت المناسب لك في أقل من 30 ثانية. يصلك التأكيد على واتساب، وتدخل لكرسيك في وقتك بالضبط.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#booking" class="btn btn-primary btn-lg" data-i18n="heroBookCta">
+                احجز موعدك الآن
+              </a>
+              <a href="tel:+213774370636" class="btn btn-secondary btn-lg">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span dir="ltr">0774 37 06 36</span>
+              </a>
+            </div>
+
+            <div class="hero-facts">
+              <div class="fact-item">
+                <span class="fact-dot open-dot" aria-hidden="true"></span>
+                <span data-i18n="heroOpenStatus">مفتوح اليوم من 10:00 إلى 22:00</span>
+              </div>
+              <div class="fact-item">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M12 21s-7-5.686-7-11a7 7 0 1 1 14 0c0 5.314-7 11-7 11Z"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                  <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8" />
+                </svg>
+                <span data-i18n="heroAddress">المحمدية، الجزائر العاصمة</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-photo-frame">
+              <img
+                src="./images/hero.jpg"
+                alt="صالون Barber the king في المحمدية، الجزائر"
+                width="960"
+                height="680"
+                fetchpriority="high"
+              />
+              <div class="hero-floating-bar">
+                <div>
+                  <div class="floating-label" data-i18n="nextSlotLabel">أقرب موعد متاح اليوم</div>
+                  <div class="floating-time" id="heroNextSlot">10:00</div>
+                </div>
+                <a href="#booking" class="floating-btn" data-i18n="heroQuickReserve">
+                  احجز الآن
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Interactive Reservation Section (100% Client-Facing) -->
+      <section class="booking-section" id="booking">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" data-i18n="bookingTitle">احجز موعدك</h2>
+            <p class="section-desc" data-i18n="bookingSubtitle">
+              اختر الخدمة، اليوم، والساعة المناسبة لك ثم أكّد موعدك مباشرة.
+            </p>
+          </div>
+
+          <div class="booking-layout">
+            <!-- Interactive Booking Form -->
+            <div class="booking-panel" id="bookingPanel">
+              <!-- Step 1: Service -->
+              <div class="booking-step">
+                <div class="step-header">
+                  <span class="step-num">1</span>
+                  <h3 class="step-title" data-i18n="step1Title">اختر الخدمة</h3>
+                </div>
+                <div class="service-picker" id="servicePicker" role="radiogroup" aria-label="Services"></div>
+              </div>
+
+              <!-- Step 2: Date & Time -->
+              <div class="booking-step">
+                <div class="step-header">
+                  <span class="step-num">2</span>
+                  <h3 class="step-title" data-i18n="step2Title">اختر اليوم والساعة</h3>
+                </div>
+
+                <div class="day-strip" id="dayStrip" role="tablist" aria-label="Days"></div>
+
+                <div class="slots-legend">
+                  <span class="legend-item">
+                    <span class="legend-swatch swatch-free"></span>
+                    <span data-i18n="legendFree">متاح</span>
+                  </span>
+                  <span class="legend-item">
+                    <span class="legend-swatch swatch-selected"></span>
+                    <span data-i18n="legendSelected">اختيارك</span>
+                  </span>
+                  <span class="legend-item">
+                    <span class="legend-swatch swatch-taken"></span>
+                    <span data-i18n="legendTaken">محجوز</span>
+                  </span>
+                </div>
+
+                <div class="slots-grid" id="slotsGrid"></div>
+              </div>
+
+              <!-- Step 3: Client Details -->
+              <form class="booking-step" id="bookingForm" novalidate>
+                <div class="step-header">
+                  <span class="step-num">3</span>
+                  <h3 class="step-title" data-i18n="step3Title">معلوماتك</h3>
+                </div>
+
+                <div class="form-row">
+                  <div class="field">
+                    <label for="clientName" data-i18n="labelName">الاسم</label>
+                    <input
+                      id="clientName"
+                      name="clientName"
+                      type="text"
+                      autocomplete="name"
+                      required
+                      data-i18n-placeholder="placeholderName"
+                      placeholder="مثال: أمين بن علي"
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="clientPhone" data-i18n="labelPhone">رقم الهاتف (واتساب)</label>
+                    <input
+                      id="clientPhone"
+                      name="clientPhone"
+                      type="tel"
+                      dir="ltr"
+                      autocomplete="tel"
+                      required
+                      placeholder="0550 12 34 56"
+                    />
+                  </div>
+                </div>
+
+                <p class="form-error" id="formError" role="alert" hidden></p>
+
+                <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="submitBookingBtn">
+                  تأكيد الحجز الآن
+                </button>
+              </form>
+            </div>
+
+            <!-- Right Column: Client Booking Summary & Confirmation Ticket -->
+            <aside class="summary-col">
+              <!-- Live Confirmation Ticket (shown after confirming) -->
+              <div class="ticket-card" id="ticketCard" hidden>
+                <div class="ticket-top">
+                  <div class="ticket-check" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                      <path
+                        d="M5 13l4 4L19 7"
+                        stroke="currentColor"
+                        stroke-width="2.4"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="ticket-title" data-i18n="ticketTitle">تم تسجيل موعدك بنجاح</h3>
+                    <p class="ticket-code" id="ticketCode">#BK-204</p>
+                  </div>
+                </div>
+
+                <dl class="ticket-grid">
+                  <div>
+                    <dt data-i18n="ticketClient">الاسم</dt>
+                    <dd id="ticketClient">—</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="ticketService">الخدمة</dt>
+                    <dd id="ticketService">—</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="ticketDate">التاريخ والساعة</dt>
+                    <dd id="ticketDate">—</dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="ticketPrice">السعر</dt>
+                    <dd id="ticketPrice">—</dd>
+                  </div>
+                </dl>
+
+                <a
+                  id="whatsappConfirmLink"
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp btn-lg btn-block"
+                  data-i18n="sendWhatsappBtn"
+                >
+                  تأكيد الموعد عبر واتساب
+                </a>
+
+                <button type="button" class="btn btn-ghost btn-block" id="bookAnotherBtn" data-i18n="bookAnotherBtn">
+                  حجز موعد آخر
+                </button>
+              </div>
+
+              <!-- Clean Client Summary Card -->
+              <div class="client-summary-card" id="clientSummaryCard">
+                <h3 class="summary-card-title" data-i18n="summaryCardTitle">ملخص موعدك</h3>
+                <dl class="summary-list">
+                  <div class="summary-row">
+                    <dt data-i18n="summaryLabelService">الخدمة</dt>
+                    <dd id="summaryService">—</dd>
+                  </div>
+                  <div class="summary-row">
+                    <dt data-i18n="summaryLabelDuration">المدة</dt>
+                    <dd id="summaryDuration">—</dd>
+                  </div>
+                  <div class="summary-row">
+                    <dt data-i18n="summaryLabelDay">اليوم</dt>
+                    <dd id="summaryDay">—</dd>
+                  </div>
+                  <div class="summary-row">
+                    <dt data-i18n="summaryLabelTime">الساعة</dt>
+                    <dd id="summaryTime" dir="ltr">—</dd>
+                  </div>
+                  <div class="summary-row summary-total">
+                    <dt data-i18n="summaryLabelTotal">السعر</dt>
+                    <dd id="summaryPrice">—</dd>
+                  </div>
+                </dl>
+
+                <div class="reassurance-list">
+                  <div class="reassurance-item">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path
+                        d="M5 13l4 4L19 7"
+                        stroke="currentColor"
+                        stroke-width="2.2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                    <span data-i18n="reassure1">الدفع في الصالون بعد الحلاقة</span>
+                  </div>
+                  <div class="reassurance-item">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path
+                        d="M5 13l4 4L19 7"
+                        stroke="currentColor"
+                        stroke-width="2.2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                    <span data-i18n="reassure2">تأكيد سريع ومباشر عبر واتساب</span>
+                  </div>
+                  <div class="reassurance-item">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path
+                        d="M5 13l4 4L19 7"
+                        stroke="currentColor"
+                        stroke-width="2.2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                    <span data-i18n="reassure3">المحمدية، الجزائر — بالقرب من الطريق الرئيسي</span>
+                  </div>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Clean Services & Prices Menu -->
+      <section class="services-section" id="services">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" data-i18n="servicesTitle">الخدمات والأسعار</h2>
+            <p class="section-desc" data-i18n="servicesSubtitle">
+              أسعار واضحة لكل خدمة. اختر ما يناسبك واضغط للحجز مباشرة.
+            </p>
+          </div>
+
+          <div class="menu-list" id="servicesMenu"></div>
+        </div>
+      </section>
+
+      <!-- Craftsmanship Gallery -->
+      <section class="gallery-section" id="gallery">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title" data-i18n="galleryTitle">من صالون Barber the king</h2>
+            <p class="section-desc" data-i18n="gallerySubtitle">
+              دقة في التدريج، نظافة في الأدوات، واهتمام بكل تفصيل.
+            </p>
+          </div>
+
+          <div class="gallery-grid">
+            <figure class="gallery-item">
+              <img
+                src="./images/fade.jpg"
+                alt="حلاقة وتدريج دقيق في صالون Barber the king"
+                width="640"
+                height="480"
+              />
+              <figcaption data-i18n="galleryCap1">تدريج دقيق وتشطيب نظيف</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img
+                src="./images/beard.jpg"
+                alt="تحديد اللحية بالمقص والشفرة"
+                width="640"
+                height="480"
+              />
+              <figcaption data-i18n="galleryCap2">تحديد اللحية والعناية بالوجه</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img
+                src="./images/hero.jpg"
+                alt="أجواء صالون Barber the king"
+                width="640"
+                height="480"
+              />
+              <figcaption data-i18n="galleryCap3">أجواء مريحة وأدوات معقّمة</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location, Hours & Contact -->
+      <section class="info-section" id="info">
+        <div class="container info-grid">
+          <div class="info-card">
+            <h2 class="info-heading" data-i18n="hoursHeading">أوقات العمل</h2>
+            <ul class="hours-list">
+              <li>
+                <span data-i18n="hoursSatThu">السبت إلى الخميس</span>
+                <strong dir="ltr">10:00 – 22:00</strong>
+              </li>
+              <li>
+                <span data-i18n="hoursFri">الجمعة</span>
+                <strong dir="ltr">14:30 – 22:30</strong>
+              </li>
+            </ul>
+            <p class="info-note" data-i18n="hoursNote">
+              نستقبل الزبائن بالحجز المسبق لتفادي الانتظار.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h2 class="info-heading" data-i18n="locationHeading">موقع الصالون والتواصل</h2>
+            <p class="location-address" data-i18n="locationFull">
+              Barber the king — المحمدية، الجزائر العاصمة (P5MG+68V)
+            </p>
+            <div class="contact-links">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Barber+the+king+Mohammadia+Alger"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                data-i18n="mapsBtn"
+              >
+                فتح الموقع في Google Maps
+              </a>
+              <a href="tel:+213774370636" class="btn btn-secondary">
+                <span data-i18n="callBtn">اتصال</span>
+                <span dir="ltr">0774 37 06 36</span>
+              </a>
+              <a
+                href="https://www.instagram.com/iyeed_31_"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+              >
+                <span>Instagram</span>
+                <span dir="ltr">@iyeed_31_</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong dir="ltr">Barber the king</strong>
+          <span data-i18n="footerCity"> — المحمدية، الجزائر</span>
+        </div>
+        <div class="footer-credit">
+          <a href="https://zaki-dev.me" target="_blank" rel="noopener noreferrer">zaki-dev.me</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Sticky Bottom Bar -->
+    <div class="mobile-sticky-bar">
+      <a href="#booking" class="btn btn-primary" data-i18n="stickyBook">احجز موعدك</a>
+      <a href="tel:+213774370636" class="btn btn-secondary" data-i18n="stickyCall">اتصال</a>
+    </div>
+
+    <!-- Private Owner Preview Modal (Clearly separated from client site) -->
+    <div class="modal-backdrop" id="ownerModal" hidden role="dialog" aria-modal="true" aria-labelledby="ownerModalTitle">
+      <div class="modal-sheet">
+        <div class="modal-header">
+          <div>
+            <span class="private-tag" data-i18n="ownerPrivateTag">خاص بصاحب الصالون فقط — لا يظهر للزبائن</span>
+            <h2 class="modal-title" id="ownerModalTitle" data-i18n="ownerModalTitle">
+              كيف تصلك الحجوزات على هاتفك
+            </h2>
+          </div>
+          <button type="button" class="modal-close" id="closeOwnerModalBtn" aria-label="Close">×</button>
+        </div>
+
+        <div class="modal-body">
+          <div class="modal-note-box" data-i18n="ownerRealNote">
+            هذا الموقع الذي رأيته هو بالضبط ما سيراه زبائنك. قبل تشغيله رسمياً، نضع صورك الحقيقية وأسعارك وأوقات عملك بالضبط.
+          </div>
+
+          <div class="modal-section">
+            <h3 class="modal-subhead" data-i18n="ownerWaTitle">1. الرسالة التي تصلك في واتساب</h3>
+            <div class="wa-phone-mock">
+              <div class="wa-header">
+                <div class="wa-avatar" aria-hidden="true">BK</div>
+                <div>
+                  <div class="wa-contact" data-i18n="waMockSender">حجز جديد من الموقع</div>
+                  <div class="wa-status" dir="ltr">0774 37 06 36</div>
+                </div>
+              </div>
+              <div class="wa-bubble" id="waLivePreview"></div>
+            </div>
+          </div>
+
+          <div class="modal-section">
+            <div class="schedule-head">
+              <div>
+                <h3 class="modal-subhead" data-i18n="agendaTitle">2. جدول مواعيدك الخاص لليوم</h3>
+                <p class="modal-day-label" id="agendaDayLabel">—</p>
+              </div>
+              <span class="agenda-count" id="agendaCount">0</span>
+            </div>
+            <ul class="agenda-list" id="agendaList"></ul>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-block" id="tryDemoFromModalBtn" data-i18n="tryDemoFromModalBtn">
+            جرّب حجز موعد تجريبي الآن
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
